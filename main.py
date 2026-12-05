@@ -283,7 +283,9 @@ def draw_lead_scene(p, x, y, w, h):
     for (sx, sy, r) in [(bx - 34, by - 22, 12), (bx + 22, by - 26, 10),
                         (bx + 34, by + 6, 11), (bx - 8, by - 34, 9)]:
         p.disc(sx, sy, r, (120, 120, 128))
-    p.text(x + 8, y + h - 18, "A HOUTHI MISSILE HITS A SAUDI NAVAL BASE", 1, (240, 240, 220))
+    cap = "A HOUTHI MISSILE HITS A SAUDI NAVAL BASE"
+    p.rect(x + 4, y + h - 21, text_width(cap, 1) + 8, 13, (16, 24, 44))
+    p.text(x + 8, y + h - 18, cap, 1, (240, 240, 220))
 
 
 def section_head(p, y, title, x=M, w=CW):
@@ -383,7 +385,7 @@ def build():
         ("AUSTRIA", "ARMY SERVICE EXTENDED TO NINE MONTHS",
          "Service for men rises to nine months from January 2027, citing Russia."),
         ("KOREA", "EX-FIRST LADY'S FIVE-YEAR TERM UPHELD",
-         "South Korea's top court upheld Kim Keon Hee's sentence for taking bribes."),
+         "South Korea's top court upheld Kim Keon Hee's five-year bribery term."),
         ("MEXICO", "FOUR MAYORS ARRESTED IN GRAFT SWEEP",
          "Municipal presidents were held in a nationwide corruption crackdown."),
     ]
@@ -400,7 +402,7 @@ def build():
     nums = [("4", "SYRIAN OFFICERS KILLED IN THE HOUTHI STRIKE"),
             ("3", "TANKERS HIT BY MINES IN THE STRAIT OF HORMUZ"),
             ("64", "KILLED IN INDONESIA'S PAPUA RIOTS"),
-            ("91", "UN NATIONS BACK RETURN OF DEPORTED UKRAINIAN CHILDREN"),
+            ("91", "UN NATIONS BACK RETURN OF DEPORTED CHILDREN"),
             ("260", "DEMOCRAT SEATS IN THE US HOUSE AFTER MINNESOTA"),
             ("50,700", "BITCOIN IN DOLLARS, DOWN 6.5% ON THE DAY")]
     nw = (CW - 50) // 6
